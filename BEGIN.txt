@@ -1,0 +1,12 @@
+LEVEL 1
+
+You are trapped in **The Upside Down**, a dark, parallel dimension mirroring Hawkins. A fleshy, vine-covered gate blocks your path back to the real world. It pulses with a sickly red light and is sealed by a high-security lock from Hawkins National Laboratory.
+
+To escape the Mind Flayer's influence and return to Hawkins, you must breach the gate's security protocols without drawing the attention of the Demogorgons.
+
+Solve the cipher to proceed.
+
+CIPHER
+transform this into a word using your coding knowledge.
+68,69,67,82,89,80,84
+

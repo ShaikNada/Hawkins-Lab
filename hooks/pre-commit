@@ -1,0 +1,59 @@
+#!/bin/bash
+
+echo "Running pre-commit hook..."
+
+# Check if ans.txt exists
+if [ -f "./ans.txt" ]; then
+  # Read the answer from ans.txt
+  ANSWER=$(<./ans.txt)
+
+  # Expected answer for Level 1
+  EXPECTED="DECRYPT"
+
+  # Compare the answer in ans.txt with the expected answer
+  if [ "$ANSWER" == "$EXPECTED" ]; then
+    echo "Answer verified successfully. Proceeding with the commit."
+
+    # Red colored success messages (Stranger Things style)
+    echo -e "\e[31mThe Gate is opening... Level 1 Cleared.\e[0m"
+    echo -e "\e[31mWelcome to The Upside Down (Level 2)!\e[0m"
+
+    # Game scenario messages
+    echo "You stand in a dark reflection of Hawkins. Three rifts appear before you, each leading to a different location."
+    echo "Choose wisely. One leads to safety, the others to the Mind Flayer."
+    echo " "
+    echo "The rifts are labeled:"
+    echo " "
+    echo "1) The Void"
+    echo "2) Starcourt Mall"
+    echo "3) Hawkins Lab"
+    echo " "
+    echo "Suddenly, the Christmas lights on the wall begin to blink frantically, spelling out a message:"
+    echo "'ANSWER TO SURVIVE'"
+    echo " "
+    echo -e "\e[96mQuestion\e[0m"
+    echo -e "\e[96mWhat is the function of the git status command?\e[0m"
+    echo -e "\e[96mOptions:\e[0m"
+    echo -e "\e[96mA) It shows the current branch and untracked files.\e[0m"
+    echo -e "\e[96mB) It stages changes for the next commit.\e[0m"
+    echo -e "\e[96mC) It removes files from the staging area.\e[0m"
+    echo " "
+    echo "Rift Matching:"
+    echo "1) The Void corresponds to Option A."
+    echo "2) Starcourt Mall corresponds to Option B."
+    echo "3) Hawkins Lab corresponds to Option C."
+    echo " "
+
+    # Remove ans.txt to indicate progression to the next level
+    rm ./ans.txt
+    echo "Level 1 file 'ans.txt' has been removed as you progress to Level 2."
+
+    exit 0  # Allow the commit
+  else
+    echo -e "\e[31mError: The answer in ans.txt is incorrect.\e[0m"
+    exit 1  # Prevent the commit
+  fi
+else
+  echo "Error: ans.txt does not exist. Please create the file with the correct answer."
+  exit 1  # Prevent the commit if ans.txt is missing
+fi
