@@ -7,41 +7,39 @@ if [ -f "./ans.txt" ]; then
   # Read the answer from ans.txt
   ANSWER=$(<./ans.txt)
 
-  # Expected answer for Level 1
-  EXPECTED="DECRYPT"
+  # Expected answer for Level 1 (ELEVEN)
+  EXPECTED="ELEVEN"
 
   # Compare the answer in ans.txt with the expected answer
   if [ "$ANSWER" == "$EXPECTED" ]; then
-    echo "Answer verified successfully. Proceeding with the commit."
+    echo "Code verified. The Gate is closing..."
 
     # Red colored success messages (Stranger Things style)
-    echo -e "\e[31mThe Gate is opening... Level 1 Cleared.\e[0m"
-    echo -e "\e[31mWelcome to The Upside Down (Level 2)!\e[0m"
+    echo -e "\e[31mSUCCESS: You have temporarily stunned the Demogorgon.\e[0m"
+    echo -e "\e[31mEntering Level 2: The Mind Flayer's Puzzle\e[0m"
 
     # Game scenario messages
-    echo "You stand in a dark reflection of Hawkins. Three rifts appear before you, each leading to a different location."
-    echo "Choose wisely. One leads to safety, the others to the Mind Flayer."
+    echo "You find yourself in the Starcourt Mall lobby. The Mind Flayer blocks the exit."
+    echo "To defeat it, you must prove your knowledge of the Grid (Git)."
     echo " "
-    echo "The rifts are labeled:"
+    echo "Three stores are open:"
+    echo "1) Scoops Ahoy"
+    echo "2) The Gap"
+    echo "3) Radio Shack"
     echo " "
-    echo "1) The Void"
-    echo "2) Starcourt Mall"
-    echo "3) Hawkins Lab"
-    echo " "
-    echo "Suddenly, the Christmas lights on the wall begin to blink frantically, spelling out a message:"
-    echo "'ANSWER TO SURVIVE'"
+    echo "A message flashes on the neon sign:"
     echo " "
     echo -e "\e[96mQuestion\e[0m"
-    echo -e "\e[96mWhat is the function of the git status command?\e[0m"
+    echo -e "\e[96mHow do you check the current status of the Upside Down (your repository)?\e[0m"
     echo -e "\e[96mOptions:\e[0m"
-    echo -e "\e[96mA) It shows the current branch and untracked files.\e[0m"
-    echo -e "\e[96mB) It stages changes for the next commit.\e[0m"
-    echo -e "\e[96mC) It removes files from the staging area.\e[0m"
+    echo -e "\e[96mA) 'git status' - Shows the current dimension (branch) and lurking monsters (untracked files).\e[0m"
+    echo -e "\e[96mB) 'git commit' - Seals the current changes into a memory.\e[0m"
+    echo -e "\e[96mC) 'git push' - Sends your signals to the other side (remote).\e[0m"
     echo " "
-    echo "Rift Matching:"
-    echo "1) The Void corresponds to Option A."
-    echo "2) Starcourt Mall corresponds to Option B."
-    echo "3) Hawkins Lab corresponds to Option C."
+    echo "Store Matching:"
+    echo "1) Scoops Ahoy corresponds to Option A."
+    echo "2) The Gap corresponds to Option B."
+    echo "3) Radio Shack corresponds to Option C."
     echo " "
 
     # Remove ans.txt to indicate progression to the next level
